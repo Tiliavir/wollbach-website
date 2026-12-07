@@ -20,7 +20,7 @@
     "not dead"
   ],
   "devDependencies": {
-    "@biomejs/biome": "2.6.9",
+    "@biomejs/biome": "2.6.10",
     "@types/grecaptcha": "3.0.9",
     "@types/jquery": "4.0.1",
     "@types/lunr": "2.3.7",
@@ -30,7 +30,7 @@
     "mvw-search-index": "3.0.3",
     "postcss": "8.5.34",
     "postcss-cli": "12.0.0",
-    "stylelint": "18.1.0",
+    "stylelint": "18.2.0",
     "stylelint-config-recommended-scss": "18.0.0",
     "typescript": "7.0.2",
     "vnu-jar": "26.11.28"
